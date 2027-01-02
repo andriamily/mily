@@ -1,0 +1,3 @@
+© 2027 MILY (Andriamily Z.). Tous droits réservés.
+Le code, les textes, les cartes et les images de ce site ne peuvent être copiés, modifiés ou réutilisés sans autorisation écrite.
+Leaflet (dossier vendor) reste soumis à sa propre licence BSD-2-Clause.
